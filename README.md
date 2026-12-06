@@ -97,7 +97,7 @@ Medical_Insurance_Cost_Prediction/
 
 ## Live Demo
 
-Coming soon.
+https://medical-insurance-cost-prediction-qjhfcaaorng3rnhd3xqpnp.streamlit.app
 
 ## Future Improvements
 
